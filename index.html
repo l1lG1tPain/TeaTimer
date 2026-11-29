@@ -7,8 +7,9 @@
 <meta name="theme-color" content="#1F1A10" media="(prefers-color-scheme: dark)">
 <title>TeaTimer</title>
 <link rel="manifest" href="manifest.json">
-<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-<link rel="apple-touch-icon" href="assets/TeaTimer.png">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,14 +17,23 @@
 </head>
 <body>
 <!-- Loader / Splash Screen -->
-<div id="app-loader" class="app-loader">
+<div id="app-loader" class="app-loader" role="status" aria-live="polite" aria-label="Загрузка TeaTimer">
   <div class="loader-content">
-    <img src="assets/TeaTimer-l.png" alt="TeaTimer" class="loader-logo">
+    <div class="loader-logo-wrap"><img src="assets/icons/icon-512.png" alt="" class="loader-logo"></div>
     <h1 class="loader-title">TeaTimer</h1>
-    <p class="loader-subtitle" id="loader-subtitle">Завариваем чай...</p>
-    <div class="loader-spinner"></div>
+    <div class="loader-brand">Akulka Projects</div>
+    <p class="loader-subtitle" id="loader-subtitle"></p>
+    <div class="loader-bar" aria-hidden="true"><div class="loader-bar-fill"></div></div>
+    <div class="loader-dots" aria-hidden="true"><span></span><span></span><span></span></div>
   </div>
 </div>
+<script>
+(function () {
+  var p = ['Греем гайвань…', 'Отмеряем листья…', 'Прогреваем чахай…', 'Ждём, пока раскроется лист…', 'Завариваем первый пролив…', 'Наливаем в пиалу…'];
+  var s = document.getElementById('loader-subtitle');
+  if (s) s.textContent = p[Math.floor(Math.random() * p.length)];
+})();
+</script>
 
 <div id="app">
   <!-- Экраны будут рендериться через JS -->

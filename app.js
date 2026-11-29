@@ -1,11 +1,11 @@
 /* ============================================
-   TeaTimer 1.2 — логика приложения
+   TeaTimer 1.3 — логика приложения
    ============================================ */
 
 // ============================================
 // Constants & Config
 // ============================================
-const APP_VERSION = '1.2';
+const APP_VERSION = '1.3';
 const DB_NAME = 'TeaTimerDB';
 const DB_VERSION = 1;
 // Fallback only — overwritten by teas.json's own strength_multiplier once it
@@ -2060,7 +2060,7 @@ async function testAlert() {
   if ('Notification' in window && Notification.permission === 'granted') {
     try {
       const reg = 'serviceWorker' in navigator ? await navigator.serviceWorker.getRegistration() : null;
-      const opts = { body: 'Так будет выглядеть напоминание о проливе', icon: 'assets/TeaTimer.png', tag: 'teatimer-test' };
+      const opts = { body: 'Так будет выглядеть напоминание о проливе', icon: 'assets/icons/icon-192.png', tag: 'teatimer-test' };
       if (reg && reg.showNotification) await reg.showNotification('TeaTimer 🍵', opts); else new Notification('TeaTimer 🍵', opts);
     } catch (e) { console.warn(e); }
   }
@@ -2088,8 +2088,8 @@ async function notifyBrewReady() {
     if (!document.hidden && state.currentScreen === 'timer') return;
     const opts = {
       body: 'Пролив готов — сливайте чай',
-      icon: 'assets/TeaTimer.png',
-      badge: 'assets/TeaTimer.png',
+      icon: 'assets/icons/icon-192.png',
+      badge: 'assets/icons/icon-192.png',
       tag: 'teatimer-ready',
       renotify: true,
       vibrate: [200, 100, 400]
@@ -3080,6 +3080,157 @@ function registerSW() {
 }
 
 // ============================================
+// Установка PWA: боттом-шит «чайная церемония» при первом открытии
+// Android — кнопка установки (beforeinstallprompt) или инструкция, iOS — инструкция
+// ============================================
+const INSTALL_SEEN_KEY = 'teatimer-install-sheet-seen';
+let deferredInstallPrompt = null;
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+});
+window.addEventListener('appinstalled', () => {
+  deferredInstallPrompt = null;
+  closeInstallSheet();
+  try { localStorage.setItem(INSTALL_SEEN_KEY, '1'); } catch (e) { /* приватный режим */ }
+});
+
+function getInstallPlatform() {
+  const ua = navigator.userAgent || '';
+  const iOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (iOS) return 'ios';
+  if (/Android/i.test(ua)) return 'android';
+  return null;                               // десктоп — шит не показываем
+}
+
+function isAppInstalled() {
+  return window.matchMedia('(display-mode: standalone)').matches
+    || window.matchMedia('(display-mode: fullscreen)').matches
+    || navigator.standalone === true;
+}
+
+async function maybeShowInstallSheet() {
+  if (isAppInstalled()) return;
+  const platform = getInstallPlatform();
+  if (!platform) return;
+  try { if (localStorage.getItem(INSTALL_SEEN_KEY)) return; } catch (e) { return; }
+  if (platform === 'android' && !deferredInstallPrompt) {
+    // браузер присылает событие установки с задержкой — ждём до 3 с
+    for (let i = 0; i < 30 && !deferredInstallPrompt; i++) await new Promise(r => setTimeout(r, 100));
+  }
+  if (state.currentScreen === 'timer' || document.querySelector('.sheet')) return;
+  showInstallSheet(platform);
+}
+
+const INSTALL_SHARE_ICON = '<svg class="inst-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>';
+const INSTALL_ADD_ICON = '<svg class="inst-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg>';
+const INSTALL_MENU_ICON = '<svg class="inst-ico" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>';
+
+function showInstallSheet(platform) {
+  if (document.getElementById('install-sheet')) return;
+  const canPrompt = platform === 'android' && !!deferredInstallPrompt;
+
+  let steps;
+  if (platform === 'ios') {
+    steps = [
+      ['一', `Нажмите «Поделиться» ${INSTALL_SHARE_ICON} внизу Safari`],
+      ['二', `Выберите «На экран „Домой“» ${INSTALL_ADD_ICON}`],
+      ['三', 'Нажмите «Добавить» — TeaTimer займёт место на вашем чайном столе'],
+    ];
+  } else if (!canPrompt) {
+    steps = [
+      ['一', `Откройте меню браузера ${INSTALL_MENU_ICON} в правом верхнем углу`],
+      ['二', 'Выберите «Установить приложение» или «Добавить на главный экран»'],
+      ['三', 'Подтвердите — TeaTimer появится среди ваших приложений'],
+    ];
+  } else {
+    steps = [
+      ['一', 'Открывается без браузера, как настоящее приложение'],
+      ['二', 'Таймер и каталог работают даже без сети'],
+      ['三', 'Напоминания о проливах приходят вовремя'],
+    ];
+  }
+
+  const sheet = document.createElement('div');
+  sheet.id = 'install-sheet';
+  sheet.className = 'sheet install-sheet';
+  sheet.innerHTML = `
+    <div class="sheet-backdrop" onclick="closeInstallSheet()"></div>
+    <div class="sheet-panel" role="dialog" aria-label="Установка TeaTimer">
+      <div class="sheet-grab"></div>
+      <div class="inst-hero">
+        <div class="inst-steam" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="inst-icon-wrap"><img src="assets/icons/icon-192.png" alt="" class="inst-icon"></div>
+      </div>
+      <div class="inst-overline"><span>茶</span> Чайная церемония</div>
+      <h2 class="inst-title">Пригласите TeaTimer<br>к своему чайному столу</h2>
+      <p class="inst-sub">${platform === 'ios'
+        ? 'Добавьте приложение на экран «Домой» — так оно откроется сразу, без браузера.'
+        : canPrompt ? 'Установите приложение — одна кнопка, и оно всегда под рукой.'
+        : 'Добавьте приложение на главный экран — так оно откроется сразу, без браузера.'}</p>
+      <ol class="inst-steps">
+        ${steps.map(([n, t]) => `<li><span class="inst-num">${n}</span><span class="inst-text">${t}</span></li>`).join('')}
+      </ol>
+      <div class="sheet-actions">
+        ${canPrompt
+          ? `<button class="btn-primary sm" onclick="installPwa()">Установить</button>
+             <button class="btn-secondary" onclick="closeInstallSheet()">Позже</button>`
+          : `<button class="btn-primary sm" onclick="closeInstallSheet()">Понятно</button>`}
+      </div>
+    </div>
+  `;
+  document.getElementById('app').appendChild(sheet);
+  requestAnimationFrame(() => sheet.classList.add('open'));
+  try { localStorage.setItem(INSTALL_SEEN_KEY, '1'); } catch (e) { /* приватный режим */ }
+}
+
+function closeInstallSheet() {
+  const el = document.getElementById('install-sheet');
+  if (!el) return;
+  el.classList.remove('open');
+  setTimeout(() => el.remove(), 260);
+}
+
+async function installPwa() {
+  if (!deferredInstallPrompt) { closeInstallSheet(); return; }
+  const ev = deferredInstallPrompt;
+  deferredInstallPrompt = null;
+  try {
+    ev.prompt();
+    const choice = await ev.userChoice;
+    if (choice && choice.outcome === 'accepted') showToast('TeaTimer устанавливается 🍵');
+  } catch (e) { console.warn('Install prompt failed', e); }
+  closeInstallSheet();
+}
+
+// ============================================
+// Лоадер: минимум 1.3 с с момента показа; повторно показывается при pull-to-refresh
+// ============================================
+const LOADER_MIN_MS = 1300;
+const LOADER_REFRESH_PHRASES = ['Завариваем свежий пролив…', 'Обновляем чайную полку…', 'Сливаем первый пролив…'];
+let loaderShownAt = 0;                       // performance.now() отсчитывается от загрузки страницы
+
+function hideAppLoader() {
+  const loader = document.getElementById('app-loader');
+  if (!loader) return;
+  const wait = Math.max(0, LOADER_MIN_MS - (performance.now() - loaderShownAt));
+  setTimeout(() => loader.classList.add('hidden'), wait);
+}
+
+function showAppLoader() {
+  const loader = document.getElementById('app-loader');
+  if (!loader) return;
+  const sub = document.getElementById('loader-subtitle');
+  if (sub) sub.textContent = LOADER_REFRESH_PHRASES[Math.floor(Math.random() * LOADER_REFRESH_PHRASES.length)];
+  loader.classList.remove('again');
+  void loader.offsetWidth;                   // перезапуск анимации карточки
+  loader.classList.add('again');
+  loader.classList.remove('hidden');
+  loaderShownAt = performance.now();
+}
+
+// ============================================
 // Initialization
 // ============================================
 async function init() {
@@ -3093,13 +3244,13 @@ async function init() {
     console.error('Init failed', e);
     const sub = document.getElementById('loader-subtitle');
     if (sub) sub.innerHTML = 'Не удалось открыть хранилище данных.<br>Закройте приватный режим или разрешите сайту хранить данные.<br><button class="btn-secondary" style="margin-top:14px;padding:10px 18px" onclick="location.reload()">Повторить</button>';
-    const sp = document.querySelector('.loader-spinner'); if (sp) sp.style.display = 'none';
+    document.querySelectorAll('.loader-bar, .loader-dots').forEach(n => { n.style.display = 'none'; });
     return;
   }
   registerSW();
 
-  const loader = document.getElementById('app-loader');
-  if (loader) loader.classList.add('hidden');
+  hideAppLoader();
+  setTimeout(maybeShowInstallSheet, LOADER_MIN_MS + 1200);
 
   // Ярлыки из manifest: ?action=brew | catalog
   const action = new URLSearchParams(location.search).get('action');
@@ -3195,8 +3346,10 @@ function initPullToRefresh() {
     el.style.transform = 'translate3d(0, 18px, 0)';
     el.style.opacity = '1';
     if (navigator.vibrate && state.settings?.vibration_enabled) navigator.vibrate([18, 40, 30]);
-    await refreshApp();
+    showAppLoader();
     reset();
+    await refreshApp();
+    hideAppLoader();
   }
 
   app.addEventListener('touchstart', (e) => {

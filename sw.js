@@ -1,6 +1,6 @@
-// TeaTimer 1.3 — service worker (офлайн-режим)
+// TeaTimer 1.3.1 — service worker (офлайн-режим)
 // Версия кэша совпадает с версией приложения: при её смене старый кэш удаляется.
-const CACHE_NAME = 'teatimer-v1.3';
+const CACHE_NAME = 'teatimer-v1.3.1';
 const SOUND_CACHE = 'teatimer-sounds-v1';
 
 // Относительные пути: абсолютные "/..." дают 404 (и ломают всю установку, ведь
@@ -32,7 +32,7 @@ const SOUNDS = [
 self.addEventListener('install', (e) => {
   e.waitUntil(
     Promise.all([
-      caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS)),
+      caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS.map(u => new Request(u, { cache: 'reload' })))),
       // Звуки кэшируем отдельно и «мягко»: их отсутствие не должно ломать установку
       caches.open(SOUND_CACHE).then(cache => Promise.allSettled(SOUNDS.map(url => cache.add(url))))
     ])
@@ -49,28 +49,46 @@ self.addEventListener('activate', (e) => {
   self.clients.claim();
 });
 
+// Код и данные приложения (страница, js, css, json, manifest) — сначала сеть, кэш только офлайн:
+// так обновление доезжает сразу, даже если старая версия уже лежит в кэше.
+// Картинки, звуки и шрифты — сначала кэш (они почти не меняются).
+const NETWORK_FIRST = /\.(?:html|js|css|json|webmanifest)$/i;
+
+function putInCache(req, res, isSound) {
+  if (res && (res.status === 200 || res.type === 'opaque')) {
+    const clone = res.clone();
+    caches.open(isSound ? SOUND_CACHE : CACHE_NAME).then(cache => cache.put(req, clone));
+  }
+  return res;
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || !req.url.startsWith('http')) return;
   const url = decodeURIComponent(req.url);
   const isSound = SOUNDS.some(s => url.includes(s.slice(2)));
+  const sameOrigin = new URL(req.url).origin === self.location.origin;
+  const path = new URL(req.url).pathname;
+  const networkFirst = sameOrigin && (req.mode === 'navigate' || path.endsWith('/') || NETWORK_FIRST.test(path));
+
+  if (networkFirst) {
+    e.respondWith(
+      fetch(req, { cache: 'no-cache' }).then(res => putInCache(req, res, false)).catch(() =>
+        caches.match(req, { ignoreSearch: req.mode === 'navigate' }).then(cached =>
+          cached || (req.mode === 'navigate' ? caches.match('./index.html') : new Response('', { status: 504, statusText: 'offline' }))
+        )
+      )
+    );
+    return;
+  }
 
   e.respondWith(
-    caches.match(req, { ignoreSearch: req.mode === 'navigate' }).then(cached => {
+    caches.match(req).then(cached => {
       if (cached) return cached;
-      return fetch(req).then(res => {
-        // status 0 — «непрозрачные» ответы (Google Fonts без crossorigin): тоже кэшируем,
-        // иначе шрифты пропадут офлайн.
-        if (res.status === 200 || res.type === 'opaque') {
-          const clone = res.clone();
-          caches.open(isSound ? SOUND_CACHE : CACHE_NAME).then(cache => cache.put(req, clone));
-        }
-        return res;
-      }).catch(() => {
-        // Офлайн и в кэше нет: для страниц отдаём приложение, для остального — пустой ответ
-        if (req.mode === 'navigate') return caches.match('./index.html');
-        return new Response('', { status: 504, statusText: 'offline' });
-      });
+      // status 0 — «непрозрачные» ответы (Google Fonts без crossorigin): тоже кэшируем,
+      // иначе шрифты пропадут офлайн.
+      return fetch(req).then(res => putInCache(req, res, isSound))
+        .catch(() => new Response('', { status: 504, statusText: 'offline' }));
     })
   );
 });

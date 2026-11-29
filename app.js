@@ -1,11 +1,11 @@
 /* ============================================
-   TeaTimer 1.3 — логика приложения
+   TeaTimer 1.3.1 — логика приложения
    ============================================ */
 
 // ============================================
 // Constants & Config
 // ============================================
-const APP_VERSION = '1.3';
+const APP_VERSION = '1.3.1';
 const DB_NAME = 'TeaTimerDB';
 const DB_VERSION = 1;
 // Fallback only — overwritten by teas.json's own strength_multiplier once it

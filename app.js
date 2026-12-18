@@ -5,7 +5,7 @@
 // ============================================
 // Constants & Config
 // ============================================
-const APP_VERSION = '1.3.1';
+const APP_VERSION = '2.0.0';
 const DB_NAME = 'TeaTimerDB';
 const DB_VERSION = 1;
 // Fallback only — overwritten by teas.json's own strength_multiplier once it
@@ -3036,7 +3036,7 @@ function buildAppShell() {
 // ============================================
 async function loadTeaData() {
   try {
-    const res = await fetch('teas.json');
+    const res = await fetch('teas.json', { cache: 'no-cache' });
     TEAS_DATA = await res.json();
     CATEGORIES = TEAS_DATA.categories || [];
     TEAS = TEAS_DATA.teas || [];

@@ -3416,6 +3416,1028 @@
       "description_ru": "Хэй ча-кирпич с «золотыми цветками» (Eurotium cristatum). Мягкий, ореховый, с оттенками сушёных фиников и дерева.",
       "is_custom": false,
       "created_at": "2026-10-09T00:00:00Z"
+    },
+    {
+      "id": "zhen-mei",
+      "name_ru": "Чжэнь Мэй",
+      "name_en": "Chun Mee",
+      "name_cn": "珍眉",
+      "category": "green",
+      "temperature_min": 80,
+      "temperature_max": 85,
+      "gaiwan_ratio_g_per_100ml": 4.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 30,
+      "steep_increment_seconds": 10,
+      "max_infusions": 4,
+      "tags": [
+        "классический",
+        "травянистый",
+        "терпкий",
+        "бодрящий"
+      ],
+      "aliases": [
+        "Кок чой",
+        "Зелёный чай №95",
+        "Чунь Ми",
+        "Chun Mee",
+        "95"
+      ],
+      "description_ru": "Самый массовый китайский зелёный чай в Узбекистане и Средней Азии: тот самый «кок чой» №95. Скрученный лист «драгоценные брови», вкус плотный, травянистый, с терпкостью и лёгкой дымкой. Пьют из пиалы весь день.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "zhu-cha",
+      "name_ru": "Чжу Ча (Ганпаудер)",
+      "name_en": "Gunpowder",
+      "name_cn": "珠茶",
+      "category": "green",
+      "temperature_min": 80,
+      "temperature_max": 85,
+      "gaiwan_ratio_g_per_100ml": 4.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 30,
+      "steep_increment_seconds": 10,
+      "max_infusions": 4,
+      "tags": [
+        "классический",
+        "терпкий",
+        "дымный",
+        "бодрящий"
+      ],
+      "aliases": [
+        "Ганпаудер",
+        "Порох",
+        "Gunpowder",
+        "Чжу Ча",
+        "Храм неба",
+        "3505"
+      ],
+      "description_ru": "Зелёный чай, скатанный в плотные шарики-«порох», из Чжэцзяна. Насыщенный, слегка дымный, с ореховой терпкостью. Основа узбекского «кок чоя» и марокканского мятного чая.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "xin-yang-mao-jian",
+      "name_ru": "Синь Ян Мао Цзянь",
+      "name_en": "Xinyang Maojian",
+      "name_cn": "信阳毛尖",
+      "category": "green",
+      "temperature_min": 80,
+      "temperature_max": 85,
+      "gaiwan_ratio_g_per_100ml": 4.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 25,
+      "steep_increment_seconds": 8,
+      "max_infusions": 5,
+      "tags": [
+        "весенний",
+        "свежий",
+        "травянистый",
+        "бодрящий"
+      ],
+      "aliases": [
+        "Синьян Маоцзянь",
+        "Ворсистые кончики из Синьяна"
+      ],
+      "description_ru": "Один из десяти знаменитых чаёв Китая, провинция Хэнань. Тонкий ворсистый лист, вкус свежий, ореховый, с ясной сладостью и лёгкой бодрящей горчинкой.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "du-yun-mao-jian",
+      "name_ru": "Ду Юнь Мао Цзянь",
+      "name_en": "Duyun Maojian",
+      "name_cn": "都匀毛尖",
+      "category": "green",
+      "temperature_min": 75,
+      "temperature_max": 80,
+      "gaiwan_ratio_g_per_100ml": 4.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 25,
+      "steep_increment_seconds": 8,
+      "max_infusions": 5,
+      "tags": [
+        "весенний",
+        "нежный",
+        "сладкий",
+        "свежий"
+      ],
+      "aliases": [
+        "Дуюнь Маоцзянь",
+        "Рыбьи крючки"
+      ],
+      "description_ru": "Зелёный чай из Гуйчжоу с мелким спиральным ворсистым листом. Нежный, сладковатый, с цветочно-фруктовым ароматом. Не любит горячую воду.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "an-ji-bai-cha",
+      "name_ru": "Ань Цзи Бай Ча",
+      "name_en": "Anji Bai Cha",
+      "name_cn": "安吉白茶",
+      "category": "green",
+      "temperature_min": 75,
+      "temperature_max": 80,
+      "gaiwan_ratio_g_per_100ml": 4.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 25,
+      "steep_increment_seconds": 8,
+      "max_infusions": 5,
+      "tags": [
+        "весенний",
+        "нежный",
+        "сладкий",
+        "свежий"
+      ],
+      "aliases": [
+        "Аньцзи белый",
+        "Аньцзи Бай Ча",
+        "Anji White"
+      ],
+      "description_ru": "Несмотря на название, это зелёный чай из Чжэцзяна: «белый» из-за светлого весеннего листа альбиноса. Бульонный, сладкий, с высоким содержанием аминокислот и почти без горечи.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "zhu-ye-qing",
+      "name_ru": "Чжу Е Цин",
+      "name_en": "Zhu Ye Qing",
+      "name_cn": "竹叶青",
+      "category": "green",
+      "temperature_min": 75,
+      "temperature_max": 80,
+      "gaiwan_ratio_g_per_100ml": 4.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 25,
+      "steep_increment_seconds": 8,
+      "max_infusions": 4,
+      "tags": [
+        "весенний",
+        "свежий",
+        "нежный",
+        "ореховый"
+      ],
+      "aliases": [
+        "Бамбуковые листья",
+        "Зелёные листья бамбука"
+      ],
+      "description_ru": "Сычуаньский зелёный чай с горы Эмэйшань, плоские почки похожи на листья бамбука. Чистый, свежий вкус с ореховыми и сливочными нотами.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "lu-mu-dan",
+      "name_ru": "Люй Му Дань (Зелёный пион)",
+      "name_en": "Green Peony",
+      "name_cn": "绿牡丹",
+      "category": "green",
+      "temperature_min": 80,
+      "temperature_max": 85,
+      "gaiwan_ratio_g_per_100ml": 3.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 60,
+      "steep_increment_seconds": 20,
+      "max_infusions": 4,
+      "tags": [
+        "цветочный",
+        "свежий",
+        "церемониальный",
+        "мягкий"
+      ],
+      "aliases": [
+        "Зелёный пион",
+        "Люй Мудань"
+      ],
+      "description_ru": "Связанный вручную «бутон» из зелёного чая. Красиво раскрывается в стеклянном чайнике. Мягкий, травянисто-цветочный.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "gong-yi-hua-cha",
+      "name_ru": "Связанный чай (Гун И Хуа Ча)",
+      "name_en": "Blooming tea",
+      "name_cn": "工艺花茶",
+      "category": "green",
+      "temperature_min": 85,
+      "temperature_max": 90,
+      "gaiwan_ratio_g_per_100ml": 1.5,
+      "rinse_recommended": false,
+      "first_steep_seconds": 120,
+      "steep_increment_seconds": 60,
+      "max_infusions": 3,
+      "tags": [
+        "цветочный",
+        "церемониальный",
+        "жасмин"
+      ],
+      "aliases": [
+        "Связанный чай",
+        "Цветущий чай",
+        "Распускающийся цветок",
+        "Blooming tea"
+      ],
+      "description_ru": "Шарик из зелёного или белого чая с цветами внутри: жасмин, амарант, хризантема, лилия. Один шарик на 300–500 мл, заваривать в стеклянном чайнике и смотреть, как он раскрывается.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "gong-mei",
+      "name_ru": "Гун Мэй",
+      "name_en": "Gong Mei",
+      "name_cn": "贡眉",
+      "category": "white",
+      "temperature_min": 85,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 25,
+      "steep_increment_seconds": 8,
+      "max_infusions": 7,
+      "tags": [
+        "медовый",
+        "фруктовый",
+        "мягкий",
+        "сладкий"
+      ],
+      "aliases": [
+        "Императорские брови",
+        "Гунмэй"
+      ],
+      "description_ru": "Белый чай из Фуцзяни между Бай Му Данем и Шоу Мэем: почки с листьями. Медово-фруктовый, с нотами сухофруктов, хорошо выдерживается и становится слаще с годами.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "huang-jin-gui",
+      "name_ru": "Хуан Цзинь Гуй",
+      "name_en": "Huang Jin Gui",
+      "name_cn": "黄金桂",
+      "category": "oolong_light",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 20,
+      "steep_increment_seconds": 5,
+      "max_infusions": 7,
+      "tags": [
+        "цветочный",
+        "сладкий",
+        "яркий",
+        "фруктовый"
+      ],
+      "aliases": [
+        "Золотой османтус",
+        "Хуан Дань"
+      ],
+      "description_ru": "Аньсийский улун из сорта Хуан Дань, родственник Те Гуань Инь. Очень яркий цветочный аромат с оттенками османтуса и персика, сладкое послевкусие.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "ben-shan",
+      "name_ru": "Бэнь Шань",
+      "name_en": "Ben Shan",
+      "name_cn": "本山",
+      "category": "oolong_light",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 20,
+      "steep_increment_seconds": 5,
+      "max_infusions": 7,
+      "tags": [
+        "цветочный",
+        "маслянистый",
+        "мягкий"
+      ],
+      "aliases": [
+        "Бэньшань"
+      ],
+      "description_ru": "Улун из Аньси, похожий на Те Гуань Инь, но мягче и доступнее. Цветочный аромат, маслянистый настой, лёгкая сладость.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "lan-gui-ren",
+      "name_ru": "Лань Гуй Жэнь (Женьшеневый улун)",
+      "name_en": "Ginseng Oolong",
+      "name_cn": "兰贵人",
+      "category": "oolong_light",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 30,
+      "steep_increment_seconds": 10,
+      "max_infusions": 6,
+      "tags": [
+        "сладкий",
+        "маслянистый",
+        "бодрящий",
+        "травянистый"
+      ],
+      "aliases": [
+        "Женьшеневый улун",
+        "Жэнь Шэнь Улун",
+        "Ginseng oolong",
+        "Орхидея женьшеня"
+      ],
+      "description_ru": "Улун, обработанный порошком американского женьшеня и солодки. Один из самых популярных чаёв в России. Сладкий, тягучий вкус с травянистым послевкусием, хорошо бодрит.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "gui-hua-wu-long",
+      "name_ru": "Гуй Хуа Улун",
+      "name_en": "Osmanthus Oolong",
+      "name_cn": "桂花乌龙",
+      "category": "oolong_light",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 25,
+      "steep_increment_seconds": 8,
+      "max_infusions": 6,
+      "tags": [
+        "цветочный",
+        "медовый",
+        "сладкий",
+        "фруктовый"
+      ],
+      "aliases": [
+        "Османтусовый улун",
+        "Улун с османтусом",
+        "Гуйхуа улун"
+      ],
+      "description_ru": "Светлый улун, ароматизированный цветами османтуса. Абрикосово-медовый аромат, мягкий сладкий вкус.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "si-ji-chun",
+      "name_ru": "Сы Цзи Чунь",
+      "name_en": "Si Ji Chun",
+      "name_cn": "四季春",
+      "category": "oolong_light",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 25,
+      "steep_increment_seconds": 8,
+      "max_infusions": 7,
+      "tags": [
+        "цветочный",
+        "сладкий",
+        "свежий",
+        "тайваньский"
+      ],
+      "aliases": [
+        "Четыре сезона весны",
+        "Four Seasons"
+      ],
+      "description_ru": "Тайваньский улун, который собирают круглый год. Яркий сиреневый цветочный аромат, сладкий, лёгкий и недорогой.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "li-shan",
+      "name_ru": "Ли Шань",
+      "name_en": "Li Shan",
+      "name_cn": "梨山",
+      "category": "oolong_light",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 30,
+      "steep_increment_seconds": 8,
+      "max_infusions": 8,
+      "tags": [
+        "горный",
+        "цветочный",
+        "маслянистый",
+        "тайваньский",
+        "редкий"
+      ],
+      "aliases": [
+        "Лишань",
+        "Грушевая гора",
+        "Gao Shan"
+      ],
+      "description_ru": "Высокогорный тайваньский улун (гао шань) с плантаций выше 2000 м. Чистый, сливочный, с фруктово-цветочными нотами и долгим сладким послевкусием.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "da-yu-ling",
+      "name_ru": "Да Юй Лин",
+      "name_en": "Da Yu Ling",
+      "name_cn": "大禹岭",
+      "category": "oolong_light",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 30,
+      "steep_increment_seconds": 8,
+      "max_infusions": 8,
+      "tags": [
+        "горный",
+        "цветочный",
+        "маслянистый",
+        "тайваньский",
+        "редкий"
+      ],
+      "aliases": [
+        "Даюйлин",
+        "Da Yu Ling"
+      ],
+      "description_ru": "Самый высокогорный и ценный тайваньский улун, плантации до 2600 м. Прозрачный, сладкий, с ароматом горных цветов и минеральностью.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "gui-fei",
+      "name_ru": "Гуй Фэй",
+      "name_en": "Gui Fei",
+      "name_cn": "贵妃乌龙",
+      "category": "oolong_dark",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 25,
+      "steep_increment_seconds": 8,
+      "max_infusions": 7,
+      "tags": [
+        "медовый",
+        "фруктовый",
+        "тайваньский",
+        "сладкий"
+      ],
+      "aliases": [
+        "Наложница",
+        "Медовая наложница",
+        "Гуйфэй улун"
+      ],
+      "description_ru": "Тайваньский улун из листа, покусанного цикадкой, как у Дун Фан Мэй Жэня, но скрученный в шарики. Медовый, фруктовый, с нотами печёного яблока.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "ba-xian-dan-cong",
+      "name_ru": "Ба Сянь Дань Цун",
+      "name_en": "Ba Xian Dan Cong",
+      "name_cn": "八仙单丛",
+      "category": "oolong_light",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 15,
+      "steep_increment_seconds": 5,
+      "max_infusions": 8,
+      "tags": [
+        "цветочный",
+        "яркий",
+        "дань цун",
+        "долгий"
+      ],
+      "aliases": [
+        "Восемь бессмертных",
+        "Басянь"
+      ],
+      "description_ru": "Гуандунский Дань Цун с очень ярким цветочным ароматом и чуть горьковатым долгим послевкусием. Заваривать коротко.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "ying-hong-jiu-hao",
+      "name_ru": "Ин Хун Цзю Хао",
+      "name_en": "Yinghong No.9",
+      "name_cn": "英红九号",
+      "category": "red",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 20,
+      "steep_increment_seconds": 7,
+      "max_infusions": 6,
+      "tags": [
+        "сладкий",
+        "медовый",
+        "шоколадный",
+        "яркий"
+      ],
+      "aliases": [
+        "Инхун №9",
+        "Красный из Индэ"
+      ],
+      "description_ru": "Гуандунский красный чай из крупнолистового сорта. Медово-карамельный, с шоколадными нотами, плотный и сладкий. Хорош и с молоком.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "jiu-qu-hong-mei",
+      "name_ru": "Цзю Цюй Хун Мэй",
+      "name_en": "Jiu Qu Hong Mei",
+      "name_cn": "九曲红梅",
+      "category": "red",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 20,
+      "steep_increment_seconds": 7,
+      "max_infusions": 6,
+      "tags": [
+        "сладкий",
+        "фруктовый",
+        "мягкий"
+      ],
+      "aliases": [
+        "Девять изгибов красной сливы",
+        "Красная слива"
+      ],
+      "description_ru": "Красный чай из окрестностей Ханчжоу с тонким скрученным листом. Мягкий, сладкий, с нотами сливы и лёгким цветочным ароматом.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "tan-yang-gong-fu",
+      "name_ru": "Тань Ян Гун Фу",
+      "name_en": "Tan Yang Gongfu",
+      "name_cn": "坦洋工夫",
+      "category": "red",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 20,
+      "steep_increment_seconds": 7,
+      "max_infusions": 6,
+      "tags": [
+        "классический",
+        "сладкий",
+        "фруктовый",
+        "медовый"
+      ],
+      "aliases": [
+        "Минь Хун",
+        "Таньян Гунфу"
+      ],
+      "description_ru": "Один из трёх классических фуцзяньских «Минь Хунов». Сладкий, фруктово-медовый, с лёгкой терпкостью.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "bai-lin-gong-fu",
+      "name_ru": "Бай Линь Гун Фу",
+      "name_en": "Bai Lin Gongfu",
+      "name_cn": "白琳工夫",
+      "category": "red",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 20,
+      "steep_increment_seconds": 7,
+      "max_infusions": 6,
+      "tags": [
+        "классический",
+        "медовый",
+        "сладкий"
+      ],
+      "aliases": [
+        "Минь Хун",
+        "Байлинь Гунфу"
+      ],
+      "description_ru": "Фуцзяньский красный чай с золотистыми почками. Медовый, мягкий, с нотами сухофруктов.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "zheng-he-gong-fu",
+      "name_ru": "Чжэн Хэ Гун Фу",
+      "name_en": "Zheng He Gongfu",
+      "name_cn": "政和工夫",
+      "category": "red",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 20,
+      "steep_increment_seconds": 7,
+      "max_infusions": 6,
+      "tags": [
+        "классический",
+        "сладкий",
+        "фруктовый"
+      ],
+      "aliases": [
+        "Минь Хун",
+        "Чжэнхэ Гунфу"
+      ],
+      "description_ru": "Третий из классических «Минь Хунов» Фуцзяни. Плотный, сладкий, с нотами фиников и лёгкой цветочностью.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "hong-bi-luo",
+      "name_ru": "Хун Би Ло (Красные спирали)",
+      "name_en": "Dian Hong Bi Luo",
+      "name_cn": "红碧螺",
+      "category": "red",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 20,
+      "steep_increment_seconds": 7,
+      "max_infusions": 6,
+      "tags": [
+        "медовый",
+        "сладкий",
+        "юньнаньский",
+        "мягкий"
+      ],
+      "aliases": [
+        "Красные спирали",
+        "Золотые спирали",
+        "Хун Билочунь"
+      ],
+      "description_ru": "Юньнаньский красный чай, скрученный в спирали из золотистых почек. Медовый, мягкий, с хлебно-карамельными нотами.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "li-zhi-hong-cha",
+      "name_ru": "Ли Чжи Хун Ча",
+      "name_en": "Lychee Black Tea",
+      "name_cn": "荔枝红茶",
+      "category": "red",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 20,
+      "steep_increment_seconds": 7,
+      "max_infusions": 5,
+      "tags": [
+        "фруктовый",
+        "сладкий",
+        "яркий"
+      ],
+      "aliases": [
+        "Личи",
+        "Красный чай с личи",
+        "Lychee tea"
+      ],
+      "description_ru": "Гуандунский красный чай, ароматизированный соком личи. Сочный фруктовый аромат, сладкий вкус. Хорош и холодным.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "ri-yue-tan-hong-cha",
+      "name_ru": "Жи Юэ Тань Хун Ча",
+      "name_en": "Sun Moon Lake Black",
+      "name_cn": "日月潭红茶",
+      "category": "red",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 4.0,
+      "rinse_recommended": false,
+      "first_steep_seconds": 20,
+      "steep_increment_seconds": 7,
+      "max_infusions": 5,
+      "tags": [
+        "тайваньский",
+        "специи",
+        "фруктовый",
+        "яркий"
+      ],
+      "aliases": [
+        "Рубин №18",
+        "Ruby 18",
+        "Озеро солнца и луны",
+        "Хун Юй"
+      ],
+      "description_ru": "Тайваньский красный чай с озера Солнца и Луны, сорт «Рубин №18». Ноты корицы, мяты и красных ягод, сладкое послевкусие.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "menghai-7542",
+      "name_ru": "Мэнхай 7542",
+      "name_en": "Menghai 7542",
+      "name_cn": "勐海7542",
+      "category": "puerh_sheng",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 10,
+      "steep_increment_seconds": 5,
+      "max_infusions": 10,
+      "tags": [
+        "классический",
+        "терпкий",
+        "блинчик",
+        "юньнаньский"
+      ],
+      "aliases": [
+        "7542",
+        "Да И 7542",
+        "Dayi 7542",
+        "Тетушкин чай"
+      ],
+      "description_ru": "Эталонный рецепт шэн пуэра фабрики Мэнхай (Да И) с 1975 года. Терпкий, медово-фруктовый в молодости, с годами становится глубже и мягче. Хорош для выдержки.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "bu-lang-shan-sheng",
+      "name_ru": "Бу Лан Шань шэн",
+      "name_en": "Bulang Shan Sheng",
+      "name_cn": "布朗山生普",
+      "category": "puerh_sheng",
+      "temperature_min": 90,
+      "temperature_max": 95,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 10,
+      "steep_increment_seconds": 5,
+      "max_infusions": 10,
+      "tags": [
+        "терпкий",
+        "насыщенный",
+        "горный",
+        "юньнаньский"
+      ],
+      "aliases": [
+        "Буланшань шэн",
+        "Bulang"
+      ],
+      "description_ru": "Шэн с гор Бу Лан в Сишуанбаньне. Мощный, горьковатый, с плотным телом и сладким возвратом. Пуэр для любителей крепкого.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "menghai-7572",
+      "name_ru": "Мэнхай 7572",
+      "name_en": "Menghai 7572",
+      "name_cn": "勐海7572",
+      "category": "puerh_shou",
+      "temperature_min": 95,
+      "temperature_max": 100,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 10,
+      "steep_increment_seconds": 5,
+      "max_infusions": 10,
+      "tags": [
+        "классический",
+        "шу пуэр",
+        "блинчик",
+        "мягкий"
+      ],
+      "aliases": [
+        "7572",
+        "Да И 7572",
+        "Dayi 7572"
+      ],
+      "description_ru": "Классический рецепт шу пуэра фабрики Мэнхай, эталон для сравнения. Гладкий, сладковатый, с нотами фиников, дерева и какао.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "menghai-v93",
+      "name_ru": "Мэнхай V93 (точа)",
+      "name_en": "Menghai V93 Tuocha",
+      "name_cn": "勐海V93沱茶",
+      "category": "puerh_shou",
+      "temperature_min": 95,
+      "temperature_max": 100,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 10,
+      "steep_increment_seconds": 5,
+      "max_infusions": 10,
+      "tags": [
+        "шу пуэр",
+        "мягкий",
+        "сладкий",
+        "классический"
+      ],
+      "aliases": [
+        "V93",
+        "Да И V93",
+        "Точа"
+      ],
+      "description_ru": "Шу пуэр фабрики Мэнхай в форме «гнезда» (точа). Мягкий, сладкий, с орехово-древесными нотами, без землистой резкости.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "xiao-qing-gan",
+      "name_ru": "Сяо Цин Гань",
+      "name_en": "Xiao Qing Gan",
+      "name_cn": "小青柑",
+      "category": "puerh_shou",
+      "temperature_min": 95,
+      "temperature_max": 100,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 15,
+      "steep_increment_seconds": 10,
+      "max_infusions": 8,
+      "tags": [
+        "цитрусовый",
+        "шу пуэр",
+        "порционный",
+        "сладкий"
+      ],
+      "aliases": [
+        "Пуэр в мандарине",
+        "Мандариновый пуэр",
+        "Зелёный мандарин",
+        "Ган Пу"
+      ],
+      "description_ru": "Шу пуэр, выдержанный внутри маленького зелёного мандарина из Синьхуэя. Яркие цитрусовые ноты поверх сладкого гладкого пуэра. Заваривают целиком, слегка надломив кожуру.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "nuo-mi-xiang",
+      "name_ru": "Ну Ми Сян (рисовый шу пуэр)",
+      "name_en": "Sticky Rice Shou",
+      "name_cn": "糯米香普洱",
+      "category": "puerh_shou",
+      "temperature_min": 95,
+      "temperature_max": 100,
+      "gaiwan_ratio_g_per_100ml": 5.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 10,
+      "steep_increment_seconds": 5,
+      "max_infusions": 8,
+      "tags": [
+        "шу пуэр",
+        "сладкий",
+        "мягкий",
+        "порционный"
+      ],
+      "aliases": [
+        "Рисовый пуэр",
+        "Пуэр с ароматом риса",
+        "Клейкий рис",
+        "Nuo Mi Xiang"
+      ],
+      "description_ru": "Шу пуэр с травой ну ми сян, которая даёт аромат клейкого риса и ванили. Очень популярен в России в мини-точах. Сладкий, мягкий, хорош для начинающих.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "cha-gao",
+      "name_ru": "Ча Гао (пуэрная смола)",
+      "name_en": "Cha Gao",
+      "name_cn": "茶膏",
+      "category": "puerh_shou",
+      "temperature_min": 95,
+      "temperature_max": 100,
+      "gaiwan_ratio_g_per_100ml": 0.3,
+      "rinse_recommended": false,
+      "first_steep_seconds": 30,
+      "steep_increment_seconds": 15,
+      "max_infusions": 4,
+      "tags": [
+        "шу пуэр",
+        "насыщенный",
+        "бодрящий"
+      ],
+      "aliases": [
+        "Смола пуэра",
+        "Пуэрный экстракт",
+        "Ча Гао",
+        "Tea paste"
+      ],
+      "description_ru": "Концентрат шу пуэра, выпаренный до твёрдой смолы. Кусочек размером с рисинку растворяется в горячей воде за минуту. Вкус шу пуэра без листьев.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "qian-liang-cha",
+      "name_ru": "Цянь Лян Ча",
+      "name_en": "Qian Liang Cha",
+      "name_cn": "千两茶",
+      "category": "heicha",
+      "temperature_min": 95,
+      "temperature_max": 100,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 15,
+      "steep_increment_seconds": 5,
+      "max_infusions": 8,
+      "tags": [
+        "выдержанный",
+        "древесный",
+        "мягкий"
+      ],
+      "aliases": [
+        "Тысяча лянов",
+        "Хуа Цзюань",
+        "Чайная колбаса"
+      ],
+      "description_ru": "Хунаньский хэй ча из Аньхуа, спрессованный в огромный столб в бамбуковой оплётке. Древесный, сладкий, с нотами сушёных фиников.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "tian-jian",
+      "name_ru": "Тянь Цзянь",
+      "name_en": "Tian Jian",
+      "name_cn": "天尖",
+      "category": "heicha",
+      "temperature_min": 95,
+      "temperature_max": 100,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 15,
+      "steep_increment_seconds": 5,
+      "max_infusions": 8,
+      "tags": [
+        "выдержанный",
+        "мягкий",
+        "сладкий"
+      ],
+      "aliases": [
+        "Небесные кончики",
+        "Аньхуа Тянь Цзянь"
+      ],
+      "description_ru": "Рассыпной хэй ча из Аньхуа из самого нежного сырья. Мягкий, сладкий, с древесными и сосновыми нотами.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "qing-zhuan",
+      "name_ru": "Цин Чжуань",
+      "name_en": "Qing Zhuan",
+      "name_cn": "青砖",
+      "category": "heicha",
+      "temperature_min": 95,
+      "temperature_max": 100,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 15,
+      "steep_increment_seconds": 5,
+      "max_infusions": 8,
+      "tags": [
+        "кирпич",
+        "древесный",
+        "выдержанный"
+      ],
+      "aliases": [
+        "Хубэйский кирпич",
+        "Цинчжуань",
+        "Зелёный кирпич",
+        "Кирпичный чай"
+      ],
+      "description_ru": "Прессованный кирпич из Хубэя, исторически поставлялся в Россию и Монголию по Чайному пути. Древесный, землистый, мягкий.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "id": "kang-zhuan",
+      "name_ru": "Кан Чжуань",
+      "name_en": "Kang Zhuan",
+      "name_cn": "康砖",
+      "category": "heicha",
+      "temperature_min": 95,
+      "temperature_max": 100,
+      "gaiwan_ratio_g_per_100ml": 6.0,
+      "rinse_recommended": true,
+      "first_steep_seconds": 15,
+      "steep_increment_seconds": 5,
+      "max_infusions": 8,
+      "tags": [
+        "кирпич",
+        "древесный",
+        "выдержанный"
+      ],
+      "aliases": [
+        "Тибетский чай",
+        "Я Ань Цзан Ча",
+        "Тибетский кирпич"
+      ],
+      "description_ru": "Сычуаньский кирпичный хэй ча из Я'аня, который веками возили в Тибет. Простой, древесный, согревающий. Хорош и для чая с молоком и маслом.",
+      "is_custom": false,
+      "created_at": "2026-12-18T00:00:00Z"
     }
   ]
 }
